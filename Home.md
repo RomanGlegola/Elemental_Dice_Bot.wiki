@@ -17,7 +17,7 @@ To run the program, you must have Python version 3.11 or newer installed. Additi
 
 ## Usage
 
-    Ensure that you have Python version 3.7 or newer installed.
+    Ensure that you have Python version 3.11 or newer installed.
     Download and unzip the program files on your computer.
     Run the bot_execute.bat script. This script will install the required libraries and start the program.
     Follow the instructions displayed on the screen.
