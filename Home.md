@@ -7,11 +7,11 @@ Elemental Dice Bot is a Python program that operates on the Matrix platform and 
 
 ## Requirements
 
-To run the program, you must have Python version 3.7 or newer installed. Additionally, the program requires several external libraries, which will be automatically installed upon first launch.
+To run the program, you must have Python version 3.11 or newer installed. Additionally, the program requires several external libraries, which will be automatically installed upon first launch.
 
 ## Installation
 
-    Ensure that you have Python version 3.7 or newer installed.
+    Ensure that you have Python version 3.11 or newer installed.
     Download and unzip the program files on your computer.
     Run the bot_execute.bat script. This script will install the required libraries and start the program.
 
